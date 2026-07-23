@@ -1,0 +1,5 @@
+Application is opened
+Application loggedin successfully
+Employee added successfully
+Application logged out successfully
+Code moved to GitHub

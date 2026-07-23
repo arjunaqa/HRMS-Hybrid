@@ -1,9 +1,10 @@
 import {Page} from '@playwright/test';
 
+import path from 'path';
+
 export class global{
 
 constructor(public page:Page){
-
 
 }
 
@@ -12,7 +13,7 @@ constructor(public page:Page){
 public url="https://ctcorphyd.com/SureshIT/login.php";
 public username="sureshit";
 public password="sureshit";
-public filepath="E:/Notes_playwright/desert.jpg";
+public filepath=path.resolve(__dirname,'./Test Data/desert.jpg');
 public lastName="Suresh";
 public firstName="Hyderabad";
 
