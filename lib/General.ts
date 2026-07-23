@@ -47,6 +47,7 @@ async waitStatement(){
 async logout(){
     await this.page.locator(this.button_Logout).click();
     console.log("Application logged out successfully");
+    console.log("Code moved to GitHub");
 }
 
 }
