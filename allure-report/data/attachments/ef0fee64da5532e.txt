@@ -1,0 +1,7 @@
+Browser launched
+Application opened
+Credentials enterd
+Home page is displayed
+Add employee screen is displayed
+New Employee added successfully
+Application closed successfully

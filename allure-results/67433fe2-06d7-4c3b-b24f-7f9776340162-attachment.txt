@@ -1,0 +1,3 @@
+Application is opened
+Application loggedin successfully
+Mouse hovered successfully

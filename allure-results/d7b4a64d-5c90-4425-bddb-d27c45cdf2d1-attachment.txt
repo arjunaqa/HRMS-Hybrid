@@ -1,0 +1,5 @@
+Application is opened
+Application loggedin successfully
+Mouse hovered successfully
+Add Employee screen is displayed
+Application logged out successfully

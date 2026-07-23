@@ -1,0 +1,4 @@
+Application is opened
+Password not given!
+Login button is clicked
+Alert is triggered

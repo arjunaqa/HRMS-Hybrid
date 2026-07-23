@@ -1,0 +1,7 @@
+Application is opened
+Password not given!
+Login button is clicked
+Alert is triggered
+Alert is handled successfully
+Home page is displayed
+Application is closed successfully
